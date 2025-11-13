@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <title>Distance Calculator</title>
+</head>
+<body>
+    
+    <div class="container">
+        <h1>Distance Calculator</h1>
+        <img src="formula.svg" alt="formula" id="formulaDisplay">
+
+        <Table>
+            <tr class="input-row">
+                <td>x₁</td>
+                <td><input type="number" class="input" name="formula" id="x1Input"></td>
+            </tr>
+            <tr class="input-row">
+                <td>x₂</td>
+                <td><input type="number" class="input" name="formula" id="x2Input"></td>
+            </tr>
+            <tr class="input-row">
+                <td>y₁</td>
+                <td><input type="number" class="input" name="formula" id="y1Input"></td>
+            </tr>
+            <tr class="input-row">
+                <td>y₂</td>
+                <td><input type="number" class="input" name="formula" id="y2Input"></td>
+            </tr>
+            <tr class="calculated-row">
+                <td id="resultLabel">RESULT:</td>
+                <td id="result"></td>
+            </tr>
+        </Table> <br>
+
+        <button type="button" onclick="calculate()">Calculate!</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
